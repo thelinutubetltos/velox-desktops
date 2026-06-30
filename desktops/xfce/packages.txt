@@ -1,0 +1,40 @@
+# XFCE desktop packages for Velox
+# Installed by the desktop switcher when selecting XFCE
+# Base ISO already provides: xorg, pipewire, bluez, networkmanager, polkit, gvfs, dconf, glib2
+
+# Core desktop
+xfce4
+xfce4-goodies
+xfwm4
+xfce4-session
+xfce4-panel
+xfdesktop
+xfce4-settings
+xfce4-terminal
+thunar
+thunar-volman
+thunar-archive-plugin
+tumbler
+mousepad
+
+# Wayland compositor + bar (required for XFCE Wayland session)
+labwc
+xorg-xwayland
+waybar-git
+swaybg
+
+# Wayland dock (chaotic-aur)
+crystal-dock-git
+
+# App launcher (used by waybar)
+nwg-drawer
+
+# Polkit auth agent (base only ships polkit-kde-agent)
+polkit-gnome
+
+# Portals (base only ships xdg-desktop-portal-kde)
+xdg-desktop-portal-gtk
+
+# Theme
+fluent-gtk-theme-git
+newaita-icons-git

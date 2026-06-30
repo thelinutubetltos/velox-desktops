@@ -1,0 +1,32 @@
+# Cinnamon desktop packages for Velox
+# Installed by the desktop switcher when selecting Cinnamon
+# Base ISO already provides: xorg, pipewire, bluez, networkmanager, polkit, gvfs, dconf, glib2
+
+# Core desktop
+cinnamon
+cinnamon-control-center
+cinnamon-desktop
+cinnamon-menus
+cinnamon-screensaver
+cinnamon-session
+cinnamon-settings-daemon
+cinnamon-translations
+muffin
+nemo
+nemo-fileroller
+nemo-preview
+
+# Terminal + text editor
+xfce4-terminal
+mousepad
+
+# Polkit auth agent (base only ships polkit-kde-agent)
+polkit-gnome
+
+# Portals (base only ships xdg-desktop-portal-kde)
+xdg-desktop-portal-xapp
+xdg-desktop-portal-gtk
+
+# Theme
+fluent-gtk-theme-git
+newaita-icons-git
