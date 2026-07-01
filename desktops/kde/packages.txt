@@ -1,0 +1,55 @@
+# KDE Plasma desktop packages for Velox
+# Installed by Calamares when user selects KDE at install time
+# Base ISO already provides: xorg, pipewire, bluez, networkmanager, polkit, gvfs, dconf, sddm, firefox, vlc, fonts
+
+###########################################################################
+####                           KDE PLASMA CORE
+###########################################################################
+
+plasma-desktop
+plasma-nm
+plasma-pa
+plasma-systemmonitor
+kdeplasma-addons
+kwin
+kscreen
+kinfocenter
+plasma-disks
+power-profiles-daemon
+accountsservice
+
+###########################################################################
+####                           KDE APPS
+###########################################################################
+
+konsole
+dolphin
+kate
+kdialog
+ark
+spectacle
+okular
+gwenview
+kcalc
+
+###########################################################################
+####                           KDE SYSTEM
+###########################################################################
+
+polkit-kde-agent
+bluedevil
+print-manager
+ksmoothdock
+
+###########################################################################
+####                           PORTALS & INTEGRATION
+###########################################################################
+
+xdg-desktop-portal-kde
+
+###########################################################################
+####                           THEMES & ICONS
+###########################################################################
+
+kvantum
+candy-icons-git

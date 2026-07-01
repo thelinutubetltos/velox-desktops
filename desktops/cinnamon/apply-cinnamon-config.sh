@@ -26,6 +26,9 @@ gsettings set org.cinnamon.desktop.interface cursor-theme 'breeze_cursors'
 # Fonts
 gsettings set org.cinnamon.desktop.interface font-name 'Noto Sans 11'
 
+# Pin Velox Control Center to app launcher favorites
+gsettings set org.cinnamon favorite-apps "['velox-control-center.desktop', 'nemo.desktop', 'xfce4-terminal.desktop', 'firefox.desktop']"
+
 # Wallpaper
 gsettings set org.cinnamon.desktop.background picture-uri \
     'file:///usr/share/wallpapers/Velox-7/contents/images/3840x2160.png'
